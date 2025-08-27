@@ -11,6 +11,7 @@ pub mod error;
 pub mod framebuffer;
 mod macros;
 pub mod prelude;
+pub mod font_atlas;
 
 pub use backend::{EmbeddedBackend, EmbeddedBackendConfig, TerminalAlignment};
 pub use embedded_graphics;
