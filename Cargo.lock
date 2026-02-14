@@ -2300,7 +2300,7 @@ checksum = "0c8d0fd677905edcbeedbf2edb6494d676f0e98d54d5cf9bda0b061cb8fb8aba"
 [[package]]
 name = "ratatui"
 version = "0.30.0"
-source = "git+https://github.com/junkdog/ratatui.git?branch=embedded-poc#6a51527b5acceeb59da67b01a2defb6542b77980"
+source = "git+https://github.com/junkdog/ratatui.git?branch=embedded-poc#2c7ed3007d6ad79fa056555f69f891f3a1c68027"
 dependencies = [
  "instability",
  "ratatui-core 0.1.0 (git+https://github.com/junkdog/ratatui.git?branch=embedded-poc)",
@@ -2330,7 +2330,7 @@ dependencies = [
 [[package]]
 name = "ratatui-core"
 version = "0.1.0"
-source = "git+https://github.com/junkdog/ratatui.git?branch=embedded-poc#6a51527b5acceeb59da67b01a2defb6542b77980"
+source = "git+https://github.com/junkdog/ratatui.git?branch=embedded-poc#2c7ed3007d6ad79fa056555f69f891f3a1c68027"
 dependencies = [
  "bitflags 2.11.0",
  "compact_str",
@@ -2349,7 +2349,7 @@ dependencies = [
 [[package]]
 name = "ratatui-widgets"
 version = "0.3.0"
-source = "git+https://github.com/junkdog/ratatui.git?branch=embedded-poc#6a51527b5acceeb59da67b01a2defb6542b77980"
+source = "git+https://github.com/junkdog/ratatui.git?branch=embedded-poc#2c7ed3007d6ad79fa056555f69f891f3a1c68027"
 dependencies = [
  "bitflags 2.11.0",
  "hashbrown 0.16.1",
